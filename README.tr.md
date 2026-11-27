@@ -23,7 +23,7 @@ Büyük boyutlu PDF belgelerinden belirli sayfa aralıklarını hızlıca ayıkl
 Depoyu yerel ortamınıza klonlayın ve bağımlılığı yükleyin:
 
 ```bash
-git clone https://github.com/<kullanici-adin>/pdf-slice.git
+git clone https://github.com/lepptin/pdf-slice.git
 cd pdf-slice
 ```
 
