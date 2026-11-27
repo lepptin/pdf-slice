@@ -23,7 +23,7 @@ Designed specifically to slice large technical manuals, books, or reports into s
 Clone the repository and install the dependency:
 
 ```bash
-git clone https://github.com/<your-username>/pdf-slice.git
+git clone https://github.com/lepptin/pdf-slice.git
 cd pdf-slice
 ```
 
